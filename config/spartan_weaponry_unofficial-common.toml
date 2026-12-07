@@ -577,6 +577,8 @@
 	disable_quiver_recipes = false
 	#Bows in this blacklist will not get Arrows pulled out of the Arrow Quiver. Use the registry ID of the bow to add to this. e.g. "minecraft:bow"|黑名单中的弓不会从箭袋中取箭。使用弓的注册 ID 添加，例如 "minecraft:bow"
 	quiver_bow_blacklist = ["botania:crystal_bow", "iceandfire:dragonbone_bow"]
+	#When true, Spartan heavy crossbows use bolts. When false, they use arrows. Defaults to true to preserve the current crossbow behavior.|设为 true 时，Spartan 重型弩使用弩箭；设为 false 时使用箭。默认值为 true，以保持当前重弩行为。
+	use_bolts_for_crossbows = true
 
 	[projectiles.wood_arrow]
 		#Base damage for wood arrows|wood arrow的基础伤害
@@ -747,6 +749,10 @@
 [trading]
 	#Set to true to disable Villagers (Weaponsmiths and Fletchers) from trading weapons from this mod|设为 true 禁用村民（武器匠、制箭师）交易本模组武器
 	disable = false
+
+[traits]
+	#Enables the Two-Handed weapon trait and its damage penalty when both hands are occupied. Disabled by default to preserve the current port's behavior.|启用“双手”武器特性及双手都持有物品时的伤害惩罚。默认禁用以保持当前移植版的行为。
+	enable_two_handed = false
 
 	[traits.damage_bonus]
 		#Changes the "Chest Damage Bonus" Weapon Trait multiplier value|调整“胸部伤害加成”特性的倍率
